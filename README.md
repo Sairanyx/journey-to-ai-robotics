@@ -29,7 +29,7 @@ Most of these were team projects. Each repository has the details.
 | [sim2real-rl-car](https://github.com/Sairanyx/sim2real-rl-car) | A small car that learned to drive only in simulation, then drove a real track with no fine-tuning | SAC, Stable-Baselines3, PyTorch, ONNX, Jetson Orin Nano |
 | [TAPE penalty system](https://github.com/Sairanyx/penalty-system) | Scores how an RC car drives from four calibrated ceiling cameras, with a penalty every 40 ms | YOLO, camera calibration, multi-camera fusion |
 | [Mecha-Fisher](https://github.com/Sairanyx/mecha-fisher) | An ice-fishing rod that detects a bite and reels in by itself, built in about five hours | Arduino, sensors, Random Forest |
-| [CAI](https://github.com/Sairanyx/bicycle-collision-radar-pole) | A roadside device that warns drivers before they hit a cyclist, with a LiDAR prototype, camera detection and a simulator. Jury award for best idea / technical product, Startup! course 2026 | ESP32-S3, C, LiDAR, YOLOv8, Pygame |
+| [CAI](https://github.com/Sairanyx/cai-collision-warning) | A roadside device that warns drivers before they hit a cyclist, with a LiDAR prototype, camera detection and a simulator. Jury award for best idea / technical product, Startup! course 2026 | ESP32-S3, C, LiDAR, YOLOv8, Pygame |
 
 ### Machine learning and AI
 
