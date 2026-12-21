@@ -147,6 +147,8 @@ I've been in competitive swimming my whole life in different countries, as an at
 
 I want to be part of building **intelligent robotic systems and embodied AI**, where data, complex systems, software, machine learning and physical machines meet. After my bachelor's I plan to continue to a master's degree in Finland in machine learning, computer science, data science, robotics or autonomous systems.
 
+I'm also exploring entrepreneurship. NY Startup! and working with Boost Turku showed me how much I enjoy turning an idea into a product, and I want to found a tech company of my own one day.
+
 ---
 
 ## What's in this repository
