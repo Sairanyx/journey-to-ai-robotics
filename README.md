@@ -37,19 +37,19 @@ This page is the overview of my studies, research work and projects. The bigger 
 
 <table>
   <tr>
-    <td width="33%"><a href="https://github.com/Sairanyx/sim2real-rl-car"><img src="docs/img/projects/sim2real.gif" alt="Sim2Real RL car driving the real track"></a><br><b>Sim2Real RL car</b><br>Trained in simulation, drove a real track. 1st place.</td>
-    <td width="33%"><a href="https://github.com/Sairanyx/craterellus"><img src="docs/img/projects/craterellus.gif" alt="Craterellus YOLO detecting mushrooms in GoPro forest video"></a><br><b>Craterellus</b><br>Finds hidden mushrooms from a drone.</td>
-    <td width="33%"><a href="https://github.com/Sairanyx/penalty-system"><img src="docs/img/projects/tape.gif" alt="TAPE tracking RC cars from ceiling cameras"></a><br><b>TAPE</b><br>Four ceiling cameras score how RC cars drive.</td>
+    <td width="33%"><a href="https://github.com/Sairanyx/sim2real-rl-car"><img src="docs/img/projects/sim2real.gif" alt="Sim2Real RL car driving the real track"></a><br><b>Sim2Real RL car</b><br>Soft Actor-Critic policy trained in simulation, then drove a real car. 1st place.</td>
+    <td width="33%"><a href="https://github.com/Sairanyx/craterellus"><img src="docs/img/projects/craterellus.gif" alt="Craterellus YOLO detecting mushrooms in GoPro forest video"></a><br><b>Craterellus</b><br>Custom CNN and YOLO11 find mushrooms in forest and drone video. 1st in course.</td>
+    <td width="33%"><a href="https://github.com/Sairanyx/penalty-system"><img src="docs/img/projects/tape.gif" alt="TAPE tracking RC cars from ceiling cameras"></a><br><b>TAPE</b><br>Four calibrated ceiling cameras score RC car driving live. Team lead.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Sairanyx/VAL"><img src="docs/img/projects/val.jpg" alt="VAL digital twin with AI copilot"></a><br><b>VAL</b><br>A plant room as a digital twin with an AI copilot.</td>
-    <td><a href="https://github.com/Sairanyx/colreg_classifier"><img src="docs/img/projects/colreg.gif" alt="COLREG classifier interface"></a><br><b>COLREG classifier</b><br>Reads ship horn signals from audio.</td>
-    <td><a href="https://github.com/Sairanyx/cai-collision-warning"><img src="docs/img/projects/cai.gif" alt="CAI simulator preventing a right hook collision"></a><br><b>CAI</b><br>Warns drivers before they hit a cyclist.</td>
+    <td><a href="https://github.com/Sairanyx/VAL"><img src="docs/img/projects/val.jpg" alt="VAL digital twin with AI copilot"></a><br><b>VAL</b><br>3D plant room scan to a digital twin with an offline AI copilot. Hackathon award.</td>
+    <td><a href="https://github.com/Sairanyx/colreg_classifier"><img src="docs/img/projects/colreg.gif" alt="COLREG classifier interface"></a><br><b>COLREG classifier</b><br>CNN and GRU classify ship horn signals from audio. 1st in Kongsberg challenge.</td>
+    <td><a href="https://github.com/Sairanyx/cai-collision-warning"><img src="docs/img/projects/cai.gif" alt="CAI simulator preventing a right hook collision"></a><br><b>CAI</b><br>Roadside device and camera detection against right hook crashes. Jury award.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Sairanyx/mecha-fisher"><img src="docs/img/projects/mecha-fisher.jpg" alt="Mecha-Fisher dashboard"></a><br><b>Mecha-Fisher</b><br>Feels the bite and reels in by itself.</td>
-    <td><a href="https://github.com/Sairanyx/space-dashboard"><img src="docs/img/projects/space-dashboard.jpg" alt="Space dashboard with live ISS data"></a><br><b>Space dashboard</b><br>Live ISS telemetry and near-Earth asteroids.</td>
-    <td><a href="https://github.com/Sairanyx/nyc-taxi-lakehouse"><img src="docs/img/projects/nyc-taxi.jpg" alt="NYC taxi lakehouse dashboard"></a><br><b>NYC taxi lakehouse</b><br>48.7 million trips through a lakehouse.</td>
+    <td><a href="https://github.com/Sairanyx/mecha-fisher"><img src="docs/img/projects/mecha-fisher.jpg" alt="Mecha-Fisher dashboard"></a><br><b>Mecha-Fisher</b><br>Arduino sensors and a Random Forest detect a bite and reel in.</td>
+    <td><a href="https://github.com/Sairanyx/retropdf"><img src="docs/img/projects/retropdf.jpg" alt="RetroPDF merge tool in the browser"></a><br><b>RetroPDF</b><br>Browser PDF tools in 11 languages. Files never leave the device.</td>
+    <td><a href="https://github.com/Sairanyx/nyc-taxi-lakehouse"><img src="docs/img/projects/nyc-taxi.jpg" alt="NYC taxi lakehouse dashboard"></a><br><b>NYC taxi lakehouse</b><br>Spark and MinIO lakehouse for 48.7 million taxi trips.</td>
   </tr>
 </table>
 
@@ -137,13 +137,15 @@ Every course, with grades and what I learned, is in **[COURSES.md](COURSES.md)**
 
 ## About me
 
-I grew up in **Greece**, lived in **London** and **Scotland**, and now study in **Finland**. Moving between countries taught me to adapt quickly and work with all kinds of people.
+I was born in **Romania** and grew up in **Greece**, lived in **London** and **Scotland**, and now study, work and live in **Finland**, where I plan to build my career. Moving between countries taught me to adapt quickly and work with all kinds of people.
 
-I've been in competitive swimming my whole life, as an athlete and as a coach, first at the University of Stirling and now at **Uinti Turku / Åbo Simning**.
+Before engineering I completed a **B.Sc. (Hons) in Sport & Exercise Science, First Class**, at the **University of Stirling** in Scotland, UK. My dissertation, supervised by Dr. Stuart Galloway in collaboration with **Precision Hydration**, analysed sweat sodium data from **2,112 endurance athletes**. That project is where my interest in data and research started.
+
+I've been in competitive swimming my whole life in different countries, as an athlete and as a coach, first at the University of Stirling and now at Uinti Turku / Åbo Simning.
 
 ### Where I'm heading
 
-I want to work on **intelligent robotic systems and embodied AI**, where software, machine learning and physical machines meet. After my bachelor's I plan to continue to a master's degree in machine learning, computer science, data science, robotics or autonomous systems.
+I want to be part of building **intelligent robotic systems and embodied AI**, where data, complex systems, software, machine learning and physical machines meet. After my bachelor's I plan to continue to a master's degree in Finland in machine learning, computer science, data science, robotics or autonomous systems.
 
 ---
 
@@ -159,12 +161,13 @@ I want to work on **intelligent robotic systems and embodied AI**, where softwar
 | [04_Advanced_Math_and_Theory](04_Advanced_Math_and_Theory) | Applied mathematics, calculus, linear algebra and statistics |
 | [05_Projects_and_Thesis](05_Projects_and_Thesis) | Project courses, work at AIS Lab and the thesis |
 
-Each course folder has a short README with what I learned and some small part of my coursework as a sample. Bigger projects live in their own repositories.
+Each course folder has a short README with what I learned and a small sample of my coursework. Bigger projects live in their own repositories.
 
 ---
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/eduardrednic/) · eduard.rednic@edu.turkuamk.fi
+- LinkedIn: [eduardrednic](https://www.linkedin.com/in/eduardrednic/)
+- Email: eduard.rednic@edu.turkuamk.fi
 
-I'm always happy to talk about projects, research and opportunities.
+I'm always happy to talk about projects, research, opportunities or anything really, so don't hesitate to get in touch!
