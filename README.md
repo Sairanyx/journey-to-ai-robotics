@@ -76,7 +76,7 @@ All at the **Autonomous & Intelligent Systems Laboratory (AIS Lab)**, Turku UAS.
 - Replaced six manual install scripts with one reproducible deployment of sixteen services.
 - Added SHA-256 upload checks, an audited transfer queue and integration tests.
 
-### SaDaTe / ARPA research data platform
+### SeDaTe / ARPA research data platform
 
 - Develop and maintain a distributed platform for environmental sensor data.
 - Work with a microservice stack: MQTT, Pulsar, MinIO, Keycloak, PostgreSQL + PostGIS and Docker.
