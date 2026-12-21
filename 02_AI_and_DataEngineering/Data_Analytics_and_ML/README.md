@@ -1,79 +1,32 @@
-﻿# Data Analytics & Machine Learning
+# Data Analytics and Machine Learning
 
----
+| Credits | Grade | Where | When |
+|---|---|---|---|
+| 5 | 5 / 5 | Turku University of Applied Sciences | Spring 2026 |
 
-##  Course Overview
+## What I learned
 
-The course covers the full machine learning pipeline, from data preparation to model evaluation. Emphasis is placed on understanding why techniques are used, not just how to implement them.
+- The machine learning process from data preparation to evaluation
+- Exploratory data analysis and visualisation with NumPy, pandas, Matplotlib and seaborn
+- Stratified sampling, missing values, imputation and feature scaling
+- Preprocessing pipelines for mixed data with ColumnTransformer
+- Regression with linear models, decision trees and random forests
+- Training linear models with the normal equation and gradient descent, and regularisation
+- Binary and multiclass classification, including one-vs-rest and one-vs-one
+- Evaluation with cross-validation, RMSE, confusion matrices, precision, recall, F1, and ROC and AUC
+- Hyperparameter tuning with grid search and randomised search
+- Clustering with k-means, the elbow method and silhouette scores
 
-The course follows:
-- *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (3rd Edition)* by Aurélien Géron
+## In this folder
 
----
+A sample of the bigger homework.
 
-## Key Concepts
+- [Housing_Data_Exploration.ipynb](Housing_Data_Exploration.ipynb): exploring California housing data, a stratified split by income, and correlations
+- [Model_Selection_and_Finetuning.ipynb](Model_Selection_and_Finetuning.ipynb): cleaning the Pima diabetes data, comparing linear regression, decision trees and random forests with cross-validation, and tuning them with grid and randomised search
+- [Classification_Evaluation.ipynb](Classification_Evaluation.ipynb): an SGD classifier on MNIST, precision and recall trade-off, ROC and AUC, and multiclass classification
+- [Transformers_and_Pipelines.ipynb](Transformers_and_Pipelines.ipynb): preprocessing pipelines with ColumnTransformer for a classification model
+- [Unsupervised_Clustering.ipynb](Unsupervised_Clustering.ipynb): k-means and silhouette analysis on the breast cancer dataset
 
-###  Machine Learning Foundations
-- What is Machine Learning and Data Analytics
-- Supervised vs Unsupervised Learning
-- Regression, Classification, Clustering
+Senior Lecturer, Computer Scientist, AI Specialist: Golnaz Sahebi
 
-###  Data Handling
-- Data exploration and visualization
-- Data cleaning and preprocessing
-- Feature engineering and transformation
-- Handling categorical variables
-
-###  Model Development
-- Linear Regression, Logistic Regression
-- Polynomial Regression
-- K-Means Clustering
-- Basic understanding of SVM and Random Forest
-
-###  Training & Optimization
-- Gradient Descent (batch, stochastic)
-- Overfitting vs Underfitting
-- Regularization (L1 / Lasso, L2 / Ridge)
-- Bias-Variance trade-off
-
-###  Model Evaluation
-- Train / Validation / Test splits
-- Cross-validation
-- Metrics:
-  - Accuracy
-  - Precision
-  - Recall
-  - F1-score
-  - Confusion Matrix
-  - ROC Curve & AUC
-
-###  Model Tuning
-- Hyperparameter tuning
-- Grid Search & Randomized Search
-
-###  Clustering Evaluation
-- Elbow Method
-- Silhouette Score
-
----
-
-## Skills Developed
-
-- Built end-to-end machine learning pipelines  
-- Applied models using scikit-learn  
-- Interpreted model performance and trade-offs  
-- Understood when and why to use specific ML techniques  
-- Debugged and analyzed ML code  
-- Worked with real datasets and practical problems  
-
----
-
-## Tools & Technologies
-
-- Python  
-- Scikit-learn  
-- NumPy  
-- Pandas  
-- Matplotlib  
-
----
+Official course description: [TUAS study guide, TT00CO52](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/24378?lang=en)
