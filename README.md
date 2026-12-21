@@ -170,6 +170,7 @@ Each course folder has a short README with what I learned and a small sample of 
 ## Get in touch
 
 - LinkedIn: [eduardrednic](https://www.linkedin.com/in/eduardrednic/)
+- GitHub: [Sairanyx](https://github.com/Sairanyx)
 - Email: eduard.rednic@edu.turkuamk.fi
 
 I'm always happy to talk about projects, research, opportunities or anything really, so don't hesitate to get in touch!
