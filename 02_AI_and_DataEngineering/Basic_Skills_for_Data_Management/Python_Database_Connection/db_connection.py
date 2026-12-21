@@ -1,5 +1,6 @@
 # HW - Connection to Databases with Python
 
+import os
 import psycopg2
 import pandas as pd
 
@@ -8,7 +9,7 @@ import pandas as pd
 conn = psycopg2.connect(
     dbname="hwdb",
     user="hwuser",
-    password="eddie",
+    password=os.environ.get("PGPASSWORD", ""),
     host="localhost",
     port=5432,
 )
