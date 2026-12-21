@@ -1,54 +1,59 @@
-# Journey to AI & Robotics
+<h1 align="center">Eduard Rednic</h1>
 
-I'm **Eduard Rednic**, a third and last year ICT Engineering student (Data Engineering & AI) at **Turku University of Applied Sciences** in Finland. I build data platforms, machine learning models and many more fun personal projects.
+<p align="center"><b>Data Engineering and AI student focused on machine learning, computer vision, robotics and autonomous systems.</b><br>
+Final-year ICT Engineering student at Turku University of Applied Sciences, Finland.</p>
 
-This page is the overview of my projects, research work and studies. The bigger projects have their own repositories, linked below. The folders here hold selected coursework and notes.
+<p align="center">
+  <img src="https://img.shields.io/badge/based%20in-Turku%2C%20Finland-FFD200?labelColor=1A1A19" alt="Based in Turku, Finland">
+  <img src="https://img.shields.io/badge/credits-202%20of%20240-FFD200?labelColor=1A1A19" alt="202 of 240 credits">
+  <img src="https://img.shields.io/badge/grade%20average-4.74%20of%205-FFD200?labelColor=1A1A19" alt="Grade average 4.74 of 5">
+  <a href="https://www.linkedin.com/in/eduardrednic/"><img src="https://img.shields.io/badge/LinkedIn-eduardrednic-FFD200?labelColor=1A1A19&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-- **Studies:** B.Eng. in ICT, 202 of 240 ECTS currently
-- **Work:** R&D Student Assistant at the Autonomous & Intelligent Systems Laboratory (AIS Lab), Turku UAS
-- **Next:** bachelor's thesis on ML-based data conversion for environmental monitoring, then project engineer work and a master's degree
+<p align="center"><a href="COURSES.md"><b>Courses</b></a> · <a href="PROJECTS.md"><b>All projects</b></a> · <a href="05_Projects_and_Thesis/Bachelors_Thesis"><b>Thesis</b></a> · <a href="#research-and-lab-experience"><b>Lab work</b></a></p>
 
 ---
+
+I like projects that leave the screen: a car that learned to drive in a simulator and then drove a real track, a drone that spots mushrooms in the forest, a fishing rod that reels in by itself. The part I enjoy most is starting with no idea how to do something and ending with a product that could make someone's life better.
+
+This page is the overview of my studies, research work and projects. The bigger projects have their own repositories, and the folders here hold selected coursework.
+
+## Currently
+
+- **Working** part time at the Autonomous and Intelligent Systems Laboratory (AIS Lab), Turku UAS, on research data platforms for environmental sensors, after a full-time developer role there in summer 2026.
+- **Starting** my [bachelor's thesis](05_Projects_and_Thesis/Bachelors_Thesis) on machine learning conversions for environmental sensor data.
+- **Building** a privacy-preserving [genomic ancestry engine](05_Projects_and_Thesis/Independent_ML_Project) that runs entirely on your own machine.
+- **Applying** for master's programmes in machine learning, computer science, data science, robotics and autonomous systems.
 
 ## Highlights
 
 - **1st place**, Autonomous Car RL Challenge 2026, Turku UAS: [sim2real-rl-car](https://github.com/Sairanyx/sim2real-rl-car)
-- **Kongsberg Challenge winner and 2nd overall**, Since AI Hackathon 2025: [colreg_classifier](https://github.com/Sairanyx/colreg_classifier)
+- **1st place among the final course projects**, Deep Learning, Turku UAS: [craterellus](https://github.com/Sairanyx/craterellus)
 - **4th in the Valmet challenge and Best Use of Entire winner**, Since AI Hackathon 2026: [VAL](https://github.com/Sairanyx/VAL)
+- **1st in the Kongsberg challenge and 2nd overall**, Since AI Hackathon 2025: [colreg_classifier](https://github.com/Sairanyx/colreg_classifier)
+- **Jury's award for best idea and technical product**, NY Startup! 2026: [cai-collision-warning](https://github.com/Sairanyx/cai-collision-warning)
 
----
+## Project gallery
 
-## Projects
+<table>
+  <tr>
+    <td width="33%"><a href="https://github.com/Sairanyx/sim2real-rl-car"><img src="docs/img/projects/sim2real.gif" alt="Sim2Real RL car driving the real track"></a><br><b>Sim2Real RL car</b><br>Trained in simulation, drove a real track. 1st place.</td>
+    <td width="33%"><a href="https://github.com/Sairanyx/craterellus"><img src="docs/img/projects/craterellus.gif" alt="Craterellus YOLO detecting mushrooms in GoPro forest video"></a><br><b>Craterellus</b><br>Finds hidden mushrooms from a drone.</td>
+    <td width="33%"><a href="https://github.com/Sairanyx/penalty-system"><img src="docs/img/projects/tape.gif" alt="TAPE tracking RC cars from ceiling cameras"></a><br><b>TAPE</b><br>Four ceiling cameras score how RC cars drive.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Sairanyx/VAL"><img src="docs/img/projects/val.jpg" alt="VAL digital twin with AI copilot"></a><br><b>VAL</b><br>A plant room as a digital twin with an AI copilot.</td>
+    <td><a href="https://github.com/Sairanyx/colreg_classifier"><img src="docs/img/projects/colreg.gif" alt="COLREG classifier interface"></a><br><b>COLREG classifier</b><br>Reads ship horn signals from audio.</td>
+    <td><a href="https://github.com/Sairanyx/cai-collision-warning"><img src="docs/img/projects/cai.gif" alt="CAI simulator preventing a right hook collision"></a><br><b>CAI</b><br>Warns drivers before they hit a cyclist.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Sairanyx/mecha-fisher"><img src="docs/img/projects/mecha-fisher.jpg" alt="Mecha-Fisher dashboard"></a><br><b>Mecha-Fisher</b><br>Feels the bite and reels in by itself.</td>
+    <td><a href="https://github.com/Sairanyx/space-dashboard"><img src="docs/img/projects/space-dashboard.jpg" alt="Space dashboard with live ISS data"></a><br><b>Space dashboard</b><br>Live ISS telemetry and near-Earth asteroids.</td>
+    <td><a href="https://github.com/Sairanyx/nyc-taxi-lakehouse"><img src="docs/img/projects/nyc-taxi.jpg" alt="NYC taxi lakehouse dashboard"></a><br><b>NYC taxi lakehouse</b><br>48.7 million trips through a lakehouse.</td>
+  </tr>
+</table>
 
-Most of these were team projects. Each repository has the details.
-
-### Robotics and embedded
-
-| Project | What it is | Built with |
-|---|---|---|
-| [sim2real-rl-car](https://github.com/Sairanyx/sim2real-rl-car) | A small car that learned to drive only in simulation, then drove a real track with no fine-tuning | SAC, Stable-Baselines3, PyTorch, ONNX, Jetson Orin Nano |
-| [TAPE penalty system](https://github.com/Sairanyx/penalty-system) | Scores how an RC car drives from four calibrated ceiling cameras, with a penalty every 40 ms | YOLO, camera calibration, multi-camera fusion |
-| [Mecha-Fisher](https://github.com/Sairanyx/mecha-fisher) | An ice-fishing rod that detects a bite and reels in by itself, built in about five hours | Arduino, sensors, Random Forest |
-| [CAI](https://github.com/Sairanyx/cai-collision-warning) | A roadside device that warns drivers before they hit a cyclist, with a LiDAR prototype, camera detection and a simulator. Jury award for best idea / technical product, Startup! course 2026 | ESP32-S3, C, LiDAR, YOLOv8, Pygame |
-
-### Machine learning and AI
-
-| Project | What it is | Built with |
-|---|---|---|
-| [Craterellus](https://github.com/Sairanyx/craterellus) | Finds small, well-hidden mushrooms in forest photos, video and a drone's live camera | Keras CNN, YOLO11, Gradio |
-| [COLREG classifier](https://github.com/Sairanyx/colreg_classifier) | Names the meaning of ship horn signals from audio, even with wind and waves | CNN + GRU, PyTorch |
-| [VAL](https://github.com/Sairanyx/VAL) | Turns a 3D scan of a plant room into a digital twin with an offline AI copilot | 3D scan processing, AI assistant |
-| [SkillCheck](https://github.com/Sairanyx/skill-check) | Skill interviews instead of CVs, scored by AI and decided by people. Built at Junction 2026 | Gemma, Gemini |
-
-### Data engineering and software
-
-| Project | What it is | Built with |
-|---|---|---|
-| [NYC Taxi Lakehouse](https://github.com/Sairanyx/nyc-taxi-lakehouse) | A lakehouse pipeline for 48.7 million taxi trips | Spark, MinIO, DuckDB, FastAPI, Streamlit |
-| [Airflow Weather Pipeline](https://github.com/Sairanyx/airflow-weather-pipeline) | An automated pipeline that cleans, validates and stores historical weather data | Airflow, Python, SQLite |
-| [Space Dashboard](https://github.com/Sairanyx/space-dashboard) | Live ISS data and near-Earth asteroids | Prometheus, Grafana, Docker |
-| [RetroPDF](https://github.com/Sairanyx/retropdf) | PDF tools that run in the browser, so files are never uploaded | JavaScript, FastAPI |
-| [Data Structures & Algorithms](https://github.com/Sairanyx/dsa_project) | Core data structures and algorithms built from scratch, with performance analysis | Python, Matplotlib |
+Every project, grouped by semester, is in **[PROJECTS.md](PROJECTS.md)**.
 
 ---
 
@@ -56,23 +61,33 @@ Most of these were team projects. Each repository has the details.
 
 All at the **Autonomous & Intelligent Systems Laboratory (AIS Lab)**, Turku UAS.
 
-### SaDaTe / ARPA Research Data Platform
-**R&D Student Assistant, January 2026 to present**
+| Period | Role |
+|---|---|
+| January to April 2027 | Bachelor's thesis worker and R&D Student Assistant, part time |
+| September 2026 to present | R&D Student Assistant, part time |
+| May to August 2026 | **Developer, full time** (professional practice) |
+| September 2025 to April 2026 | R&D Student Assistant, part time |
+| May to July 2025 | Research Intern (field-specific practice) |
+
+### WCCS research data platform
+
+- Designed a fine-grained authorization model enforced through Keycloak across PostgreSQL, InfluxDB, SeaweedFS and Grafana.
+- Rebuilt the ingestion pipeline for Fintraffic's live vessel feed with MQTT and Apache Pulsar into InfluxDB, with validation and duplicate detection.
+- Replaced six manual install scripts with one reproducible deployment of sixteen services.
+- Added SHA-256 upload checks, an audited transfer queue and integration tests.
+
+### SaDaTe / ARPA research data platform
 
 - Develop and maintain a distributed platform for environmental sensor data.
 - Work with a microservice stack: MQTT, Pulsar, MinIO, Keycloak, PostgreSQL + PostGIS and Docker.
 - Contributed to a prototype for moving object storage from Ambry to MinIO, and to WFS connectors for GeoServer-based sensor endpoints.
 
 ### SAVY environmental monitoring platform
-**R&D Student Assistant, January to March 2026**
 
 - Rebuilt the frontend from scratch, working directly with the environmental scientists who use it.
 - Improved how sensor data is queried by site, and debugged live systems from the database to the client.
-
-**Research Intern, May to July 2025**
-
 - Profiled a Flask REST API serving time-series data from InfluxDB and documented its bottlenecks.
-- Built asynchronous data exports with Celery and Redis, so large requests no longer timed out.
+- Built the data export engine: asynchronous Celery tasks with Redis, and CSV and XLSX export from InfluxDB and PostgreSQL.
 - Added OpenAPI documentation and health monitoring.
 
 ---
@@ -81,60 +96,70 @@ All at the **Autonomous & Intelligent Systems Laboratory (AIS Lab)**, Turku UAS.
 
 **B.Eng. in Information and Communications Technology, Data Engineering & AI**, Turku UAS, 2024 to present
 
-Courses are from Turku UAS unless another university is named. I take extra courses at other Finnish universities to strengthen my mathematics and embedded skills.
+202 of 240 credits completed, with a grade average of 4.74 out of 5. Alongside my degree I took courses at the University of Turku, Tampere University and the University of Helsinki to strengthen my mathematics and embedded skills.
 
-| Area | Completed courses |
-|---|---|
-| **AI and machine learning** | Deep Learning · Data Analytics and Machine Learning · Introduction to Artificial Intelligence |
-| **Data engineering** | Big Data Engineering · Cloud Services · Introduction to Data Engineering · Databases · Basic Skills for Data Management |
-| **Programming and systems** | Data Structures and Algorithms · Embedded Systems Programming (University of Turku) · Introduction to Programming (University of Helsinki) · Internet Networks and Security · Basics of Git · Low-Code Software Development |
-| **Mathematics** | Multivariable Calculus (Tampere University) · Vectors and Matrices (Tampere University) · Discrete Mathematics (University of Turku) · Basics of Statistics and R I (University of Helsinki) · Topics in Applied Mathematics · Calculus · Engineering Precalculus |
-| **Physics and electronics** | Engineering Physics · Measurements in Physics · Introduction to Electronics |
-| **Projects and business** | NY Startup! · SUSTIS Sustainable Development Project |
+| Area | Credits | Examples |
+|---|---|---|
+| Data engineering and AI | 50 | Deep Learning, Reinforcement Learning, Big Data Engineering, Cloud Services, DevOps |
+| Projects and work | 49 | R&D Project, NY Startup!, SUSTIS, practical training including two periods at AIS Lab |
+| Mathematics and physics | 43 | Multivariable Calculus, Vectors and Matrices, Discrete Mathematics, Statistics and R |
+| Software and ICT | 27 | Databases, Internet Networks and Security, Introduction to Programming |
+| Embedded and electronics | 10 | Embedded Systems Programming, Introduction to Electronics |
 
-**Being finalised:** Reinforcement Learning · DevOps · R&D Project ([TAPE penalty system](https://github.com/Sairanyx/penalty-system))
+Every course, with grades and what I learned, is in **[COURSES.md](COURSES.md)**.
+
+**Spring 2027:** [bachelor's thesis](05_Projects_and_Thesis/Bachelors_Thesis) at AIS Lab, continuing the R&D project by integrating TAPE with the Sim2Real cars, an [independent ML project](05_Projects_and_Thesis/Independent_ML_Project) on privacy-preserving genomic ancestry estimation, and C++ at Aalto University. These 38 credits complete my degree.
 
 ---
 
 ## Technical skills
 
-| Area | Tools |
-|---|---|
-| **Programming** | Python, SQL, C, JavaScript and React (basic), Bash |
-| **Machine learning** | PyTorch, Keras, Scikit-Learn, Stable-Baselines3, YOLO, OpenCV, ONNX |
-| **Data engineering** | Spark, Airflow, Kafka, MQTT, Pulsar, MinIO / S3, DuckDB, Pandas |
-| **Databases** | PostgreSQL + PostGIS, InfluxDB |
-| **Backend** | Flask, FastAPI, Celery, Redis, OpenAPI |
-| **DevOps** | Docker, Linux, Git, GitLab CI, GitHub Actions, Prometheus, Grafana |
-| **Hardware** | Jetson Orin Nano, Arduino, ESP32, cameras and sensors |
+<p align="center"><img src="https://skillicons.dev/icons?i=python,c,js,ts,react,pytorch,tensorflow,sklearn,opencv,fastapi,flask,postgres,redis,kafka,docker,linux,bash,git,githubactions,gitlab,grafana,prometheus,aws,arduino,matlab,r,threejs,godot&perline=14" alt="Skill icons"></p>
+
+**Confident** means I have used it in several projects or at work. **Have used** means I have built at least one project with it.
+
+| Area | Confident | Have used |
+|---|---|---|
+| **Programming** | Python, SQL, Bash | C, JavaScript, TypeScript, MATLAB, R |
+| **Computer vision** | YOLO (v8, 11), OpenCV, object detection and tracking | MediaPipe, camera calibration (ChArUco), multi-camera fusion, CNN heatmaps |
+| **Deep learning** | PyTorch, Keras, CNNs | GRUs, Transformers, curriculum learning, synthetic data, ONNX export |
+| **Reinforcement learning** | Soft Actor-Critic, Stable-Baselines3, sim-to-real transfer | DonkeyCar simulator |
+| **Machine learning** | scikit-learn, Random Forest, model evaluation | XGBoost, clustering |
+| **Audio and signals** | | librosa, mel spectrograms, audio classification |
+| **Robotics and hardware** | Jetson Orin Nano, Arduino | ESP32-S3 (ESP-IDF), LiDAR, DJI Tello drone, stepper motors |
+| **Data engineering** | Airflow, MQTT, MinIO and S3, pandas, ETL | Spark, Kafka, Pulsar, DuckDB, Parquet |
+| **Databases** | PostgreSQL and PostGIS, SQLite | InfluxDB, MongoDB, MySQL, Supabase |
+| **Backend and web** | Flask, FastAPI | Celery, Redis, Gradio, Streamlit, React, Three.js, Vite |
+| **LLMs and AI apps** | | Local LLMs, Gemini and Gemma |
+| **DevOps and cloud** | Docker, Linux, Git | GitLab CI, GitHub Actions, Prometheus, Grafana, Caddy, AWS, Netlify |
 
 ---
 
 ## About me
 
-I was born in **Romania**, grew up in **Greece**, lived in **London** and **Scotland**, and now study in **Finland**. Moving between countries taught me to adapt quickly and work with all kinds of people.
-
-Before engineering I completed a **B.Sc. (Hons) in Sport & Exercise Science, First Class**, at the **University of Stirling**. My dissertation, supervised by Dr. Stuart Galloway, analysed sweat sodium data from **2,112 endurance athletes**. That project is where my interest in data and research started.
+I grew up in **Greece**, lived in **London** and **Scotland**, and now study in **Finland**. Moving between countries taught me to adapt quickly and work with all kinds of people.
 
 I've been in competitive swimming my whole life, as an athlete and as a coach, first at the University of Stirling and now at **Uinti Turku / Åbo Simning**.
 
 ### Where I'm heading
 
-I want to work on **intelligent robotic systems and embodied AI**, where software, machine learning and physical machines meet. After my bachelor's I plan to continue to a master's degree in machine learning, robotics or autonomous systems.
+I want to work on **intelligent robotic systems and embodied AI**, where software, machine learning and physical machines meet. After my bachelor's I plan to continue to a master's degree in machine learning, computer science, data science, robotics or autonomous systems.
 
 ---
 
 ## What's in this repository
 
-| Folder | Contents |
+| | |
 |---|---|
-| [01_Foundations](01_Foundations) | First-year mathematics, physics and programming |
-| [02_AI_and_DataEngineering](02_AI_and_DataEngineering) | Data engineering, databases, big data and machine learning coursework |
-| [03_Robotics_and_Embedded](03_Robotics_and_Embedded) | Embedded systems notes |
-| [04_Advanced_Math_and_Theory](04_Advanced_Math_and_Theory) | Multivariable calculus and applied mathematics |
-| [05_Projects_and_Thesis](05_Projects_and_Thesis) | Project work and early prototypes |
+| [COURSES.md](COURSES.md) | Every course with grades and what I learned |
+| [PROJECTS.md](PROJECTS.md) | Every project, grouped by semester |
+| [01_Foundations](01_Foundations) | Mathematics, physics, programming, networking and languages |
+| [02_AI_and_DataEngineering](02_AI_and_DataEngineering) | Data engineering, machine learning, deep learning and reinforcement learning |
+| [03_Robotics_and_Embedded](03_Robotics_and_Embedded) | Electronics, embedded C and control |
+| [04_Advanced_Math_and_Theory](04_Advanced_Math_and_Theory) | Applied mathematics, calculus, linear algebra and statistics |
+| [05_Projects_and_Thesis](05_Projects_and_Thesis) | Project courses, work at AIS Lab and the thesis |
 
-This is a selection, not everything I've done. Some folders are only placeholders, because the work lives in its own repository or can't be shared publicly.
+Each course folder has a short README with what I learned and some small part of my coursework as a sample. Bigger projects live in their own repositories.
 
 ---
 
