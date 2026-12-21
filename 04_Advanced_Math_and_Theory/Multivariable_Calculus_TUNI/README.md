@@ -1,38 +1,19 @@
-﻿# Multivariable_Calculus_TUNI
+# Multivariable Calculus
 
-Short weekly summaries from the Multivariable Calculus course.
+| Credits | Grade | Where | When |
+|---|---|---|---|
+| 5 | 4 / 5 | Tampere University (MATH.APP.220), credited at TUAS | Spring 2026 |
 
-## Topics Covered
+## What I learned
 
-- Parametric curves and vector functions
-- Multivariable functions and surfaces
-- Riemann sums and integral definition
-- Double integrals
-- Integration over general regions
-- Polar coordinate integrals
-- Triple integrals
+- Parametric curves and vector-valued functions, plotted in MATLAB
+- Functions of several variables: graphs, contour plots, limits and continuity
+- Partial derivatives, directional derivatives, the gradient, and the chain rule with the derivative matrix
+- Local and global extreme values
+- Double integrals from Riemann sums, over rectangles and general regions
+- Integrals in polar coordinates, and triple integrals in cylindrical and spherical coordinates
+- Mathematical proofs, a substantial part of both the lectures and the final exam
 
+Weekly written and MATLAB exercises, and a final paper exam taken in person in Tampere.
 
-## Learning Reflection
-
-This repository documents my progress through the Multivariable Calculus course at Tampere University.
-
-### What felt intuitive
-
-- Parametric curves and vector functions were relatively intuitive because they resemble motion in physics (position, velocity, acceleration).
-- The idea of volume under a surface using double integrals became clearer once the geometric interpretation was understood.
-
-### What was challenging
-
-- Determining integration limits when the region is not rectangular.
-- Understanding why coordinate transformations introduce extra factors (e.g., the `r` term in polar integrals).
-- Visualizing triple integration regions in three dimensions.
-
-### Progress Over the Weeks
-
-At the beginning, many concepts felt abstract, especially when interpreting integration regions or coordinate changes.  
-However, after working through the exercises and visualizing the problems geometrically, the structure of multivariable integration became clearer.
-
-By the later weeks, changing coordinate systems (polar, cylindrical, spherical) started to feel more natural, especially when the geometry of the region suggested a better coordinate system.
-
-Overall, the course gradually shifted from abstract definitions to geometric intuition and problem-solving strategies.
+Official course description: [Tampere University study guide, MATH.APP.220](https://www.tuni.fi/studentsguide/curriculum/course-units/tut-cu-g-47510?year=2025)

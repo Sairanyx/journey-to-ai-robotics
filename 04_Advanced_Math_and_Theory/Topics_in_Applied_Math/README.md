@@ -1,44 +1,22 @@
-﻿📘 Applied Mathematics for ICT (5 ECTS)
+# Topics in Applied Mathematics
 
-This course develops the mathematical foundations required for computer science, cryptography, AI algorithms, and robotics. The focus is not on memorization, but on formal proof construction, algorithmic reasoning, and mathematical problem-solving.
+| Credits | Grade | Where | When |
+|---|---|---|---|
+| 5 | 5 / 5 | Turku University of Applied Sciences | Autumn 2025 |
 
-🔹 Core Topics & Skills
+## What I learned
 
-1. Mathematical Logic
+- Logic: propositional logic, logical equivalence and truth tables
+- Combinatorics: the sum and product rules, permutations and combinations
+- Number theory: divisibility, the Euclidean algorithm and congruences
+- Cryptography: RSA and hash functions built on number theory
+- Sequences and series: arithmetic and geometric sums, power series and induction
+- Taylor polynomials for numerical approximation
+- Fourier series
+- Recursive equations and graph theory
 
-- Propositional and predicate logic
-- Logical equivalence, normal forms (CNF/DNF), inference rules
-- Construction of formal proofs using logical laws and truth tables
+The course had weekly handwritten assignments and two handwritten problem-solving exams, one halfway through the semester and one at the end, all solved without digital tools.
 
-2. Number Theory & Cryptography
+Senior lecturer: Hazem Al-bermanei.
 
-- Divisibility, GCD, Euclidean algorithm
-- Modular arithmetic, residue classes, Fermat’s theorem
-- Proof-based cryptographic foundations, including RSA and hash functions
-
-3. Combinatorics
-
-- Permutations, combinations, binomial coefficients
-- Counting proofs and combinatorial identities
-- Applications to probability and complexity analysis
-
-4. Sequences & Recurrence Relations
-
-- Closed-form solutions
-- Mathematical induction proofs
-- Series expansions: Taylor and Fourier series (applied in signal processing and ML approximation)
-
-5. Graph Theory
-
-- Graphs, paths, cycles, planarity, trees
-- Connectivity and Euler/Hamilton concepts
-- Basis for routing, networks, and robot motion planning
-
----
-
-
-🔹 Main Challenges
-
----
-
-🔹 Main Learnings beside content
+Official course description: [TUAS study guide, TE00CE13](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/20958?lang=en)
