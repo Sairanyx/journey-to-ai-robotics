@@ -128,7 +128,7 @@ Every course, with grades and what I learned, is in **[COURSES.md](COURSES.md)**
 | **Machine learning** | scikit-learn, Random Forest, model evaluation | XGBoost, clustering |
 | **Audio and signals** | | librosa, mel spectrograms, audio classification |
 | **Robotics and hardware** | Jetson Orin Nano, Arduino | ESP32-S3 (ESP-IDF), LiDAR, DJI Tello drone, stepper motors |
-| **Data engineering** | Airflow, MQTT, MinIO and S3, pandas, ETL | Spark, Kafka, Pulsar, DuckDB, Parquet |
+| **Data engineering** | Airflow, MQTT, MinIO and S3, pandas, ETL | Spark, Kafka, Pulsar, DuckDB, Parquet, LoRaWAN payload decoders |
 | **Databases** | PostgreSQL and PostGIS, SQLite | InfluxDB, MongoDB, MySQL, Supabase |
 | **Backend and web** | Flask, FastAPI | Celery, Redis, Gradio, Streamlit, React, Three.js, Vite |
 | **LLMs and AI apps** | | Local LLMs, Gemini and Gemma |
