@@ -85,6 +85,7 @@ All at the **Autonomous & Intelligent Systems Laboratory (AIS Lab)**, Turku UAS.
 ### SAVY environmental monitoring platform
 
 - Rebuilt the frontend from scratch, working directly with the environmental scientists who use it.
+- Developed payload decoders for LoRaWAN sensors, working from the sensors' technical documentation.
 - Improved how sensor data is queried by site, and debugged live systems from the database to the client.
 - Profiled a Flask REST API serving time-series data from InfluxDB and documented its bottlenecks.
 - Built the data export engine: asynchronous Celery tasks with Redis, and CSV and XLSX export from InfluxDB and PostgreSQL.
