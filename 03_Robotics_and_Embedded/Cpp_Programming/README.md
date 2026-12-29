@@ -2,7 +2,7 @@
 
 | Credits | Status | When | Where |
 |---|---|---|---|
-| 5 | Not done yet | Spring 2027 | Aalto University |
+| 5 | Not done yet | Spring 2027 | Tampere University |
 
 ## Why C++
 
