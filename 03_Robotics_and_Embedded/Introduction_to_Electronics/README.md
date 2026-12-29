@@ -11,6 +11,7 @@
 - Capacitors, diodes and rectifiers
 - Bipolar transistors (2N3904) and their operating regions
 - Operational amplifiers (LM741): voltage followers and amplifier circuits
+- Digital electronics: the basics of logic gates
 - Checking every calculation in a circuit simulator and comparing it with lab measurements
 
 A demanding course, graded on written homework problems, attendance, four labs with reports, and an exam.
