@@ -19,4 +19,4 @@ I also completed AWS Academy Cloud Foundations and hold the AWS Academy Graduate
 
 Course project: an AWS architecture and cost comparison for my app [RetroPDF](https://github.com/Sairanyx/retropdf).
 
-Official course description: [TUAS study guide, TT00CN73](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/23839?lang=en)
+Official course description: [TUAS study guide, TT00CN73](https://opinto-opas.turkuamk.fi/realization/41035?lang=en)

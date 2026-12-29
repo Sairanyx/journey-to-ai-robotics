@@ -20,4 +20,4 @@ Weekly labs on networking and on information security.
 
 NAT lab with Atakan Akbay, Claudia Mofor Mezoh Ngum and Oleksandr Yakovlev. Network security lab with Zoi Theofilakou and Zain Butt.
 
-Official course description: [TUAS study guide, TE00CN56](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/23804?lang=en)
+Official course description: [TUAS study guide, TE00CN56](https://opinto-opas.turkuamk.fi/realization/37230?lang=en)

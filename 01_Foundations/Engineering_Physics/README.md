@@ -17,4 +17,4 @@
 
 The course had weekly online problem-solving exercises, and two handwritten problem-solving exams without digital tools, one halfway through the semester and one at the end.
 
-Official course description: [TUAS study guide, TE00BZ99](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/19646?lang=en)
+Official course description: [TUAS study guide, TE00BZ99](https://opinto-opas.turkuamk.fi/realization/34361?lang=en)

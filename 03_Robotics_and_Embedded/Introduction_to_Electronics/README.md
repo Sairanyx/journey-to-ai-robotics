@@ -34,4 +34,4 @@ Lab reports with Zoi Theofilakou.
 | [Lab3_Report.pdf](Lab3_Report.pdf) | Bipolar transistor |
 | [Lab4_Report.pdf](Lab4_Report.pdf) | Operational amplifier |
 
-Official course description: [TUAS study guide, TE00CE12](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/20957?lang=en)
+Official course description: [TUAS study guide, TE00CE12](https://opinto-opas.turkuamk.fi/realization/37229?lang=en)

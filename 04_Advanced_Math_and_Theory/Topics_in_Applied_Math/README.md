@@ -19,4 +19,4 @@ The course had weekly handwritten assignments and two handwritten problem-solvin
 
 Senior lecturer: Hazem Al-bermanei.
 
-Official course description: [TUAS study guide, TE00CE13](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/20958?lang=en)
+Official course description: [TUAS study guide, TE00CE13](https://opinto-opas.turkuamk.fi/realization/38670?lang=en)

@@ -16,4 +16,4 @@
 
 Lab group ZEZ with Zoi Theofilakou and Zain Butt.
 
-Official course description: [TUAS study guide, 5051115](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/2787?lang=en)
+Official course description: [TUAS study guide, 5051115](https://opinto-opas.turkuamk.fi/realization/36724?lang=en)

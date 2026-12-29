@@ -27,4 +27,4 @@ Senior Lecturer, Computer Scientist, AI Specialist: Golnaz Sahebi
 
 Senior Advisor: Tommi Tuomola
 
-Official course description: [TUAS study guide, TT00CN68](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/23834?lang=en)
+Official course description: [TUAS study guide, TT00CN68](https://opinto-opas.turkuamk.fi/realization/38699?lang=en)

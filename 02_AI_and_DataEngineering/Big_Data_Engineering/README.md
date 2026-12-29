@@ -22,4 +22,4 @@ A sample of the bigger homework.
 
 Senior Advisor: Tommi Tuomola
 
-Official course description: [TUAS study guide, TT00CN70](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/23836?lang=en)
+Official course description: [TUAS study guide, TT00CN70](https://opinto-opas.turkuamk.fi/realization/41019?lang=en)

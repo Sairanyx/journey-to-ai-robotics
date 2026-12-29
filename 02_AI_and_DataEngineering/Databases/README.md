@@ -19,4 +19,4 @@ A sample of the bigger homework.
 
 - [SQL_Database_Project](SQL_Database_Project): practical work: a MySQL database for robotics experiments with 8 tables in 3NF, sample data, join and aggregate queries, a summary view and a read-only user
 
-Official course description: [TUAS study guide, TE00CS89](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/27030?lang=en)
+Official course description: [TUAS study guide, TE00CS89](https://opinto-opas.turkuamk.fi/realization/38882?lang=en)

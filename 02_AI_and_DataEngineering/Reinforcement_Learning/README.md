@@ -48,4 +48,4 @@ A sample of the bigger homework.
 
 Senior Lecturer, Computer Scientist, AI Specialist: Golnaz Sahebi
 
-Official course description: [TUAS study guide, TT00DM63](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/32491?lang=en)
+Official course description: [TUAS study guide, TT00DM63](https://opinto-opas.turkuamk.fi/realization/42738?lang=en)

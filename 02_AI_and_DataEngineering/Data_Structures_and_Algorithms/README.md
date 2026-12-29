@@ -27,4 +27,4 @@ A sample of the bigger homework.
 
 - [Algorithm_Design_Exercises.ipynb](Algorithm_Design_Exercises.ipynb): algorithms written to a given time and space complexity, with correctness arguments
 
-Official course description: [TUAS study guide, TT00CN71](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/23837?lang=en)
+Official course description: [TUAS study guide, TT00CN71](https://opinto-opas.turkuamk.fi/realization/38698?lang=en)

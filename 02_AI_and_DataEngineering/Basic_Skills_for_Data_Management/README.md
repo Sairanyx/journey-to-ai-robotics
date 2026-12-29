@@ -21,4 +21,4 @@ A sample of the bigger homework.
 - [Joining_Tables.ipynb](Joining_Tables.ipynb): joins and merges with pandas
 - [Python_Database_Connection](Python_Database_Connection): loads CSV data into PostgreSQL in Docker with psycopg2 and queries it
 
-Official course description: [TUAS study guide, TT00CN80](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/23846?lang=en)
+Official course description: [TUAS study guide, TT00CN80](https://opinto-opas.turkuamk.fi/realization/38700?lang=en)

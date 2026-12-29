@@ -17,4 +17,4 @@
 
 Course project: [space-dashboard](https://github.com/Sairanyx/space-dashboard), live ISS telemetry and NASA near-Earth asteroids in Grafana, with a custom Prometheus exporter. It runs with Docker Compose on a CSC cloud virtual machine.
 
-Official course description: [TUAS study guide, TT00CD85](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/20833?lang=en)
+Official course description: [TUAS study guide, TT00CD85](https://opinto-opas.turkuamk.fi/realization/42720?lang=en)
