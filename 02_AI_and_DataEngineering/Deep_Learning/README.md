@@ -11,9 +11,11 @@
 - Network structure, layers in matrix form and choosing the number of neurons
 - The forward pass, loss functions and training with backpropagation
 - Activation functions: ReLU, sigmoid and softmax, and when to use each
-- Building and training networks with TensorFlow and Keras
-- Convolutional neural networks for computer vision and pattern recognition
-- Object detection with YOLO on images and video
+- Building and training networks with TensorFlow and Keras: regression on California house prices and classification on CIFAR-10
+- Convolutional neural networks: filters, feature maps, pooling and flattening, built for Fashion-MNIST and CIFAR-10
+- Improving models: data augmentation, dropout, L2 regularisation, batch normalisation, class weights, early stopping and learning rate schedules
+- Evaluation: balanced accuracy, precision, recall, ROC AUC and error analysis
+- Object detection with YOLO on images, video and a live drone camera
 - Neural networks for natural language processing
 
 Course project: [Craterellus](https://github.com/Sairanyx/craterellus), real-time mushroom detection in forest photos and drone video. It took first place among the final course projects.
