@@ -8,8 +8,9 @@
 
 - Vectors: dot, cross and vector triple products
 - Matrix algebra: products, transposes, inverses with Gauss-Jordan elimination, and determinants
-- Systems of linear equations
-- Subspaces: row, column and null spaces, bases, rank and nullity, and spans
+- Systems of linear equations with Gaussian elimination, in vector and matrix form
+- Lines and planes described with vectors
+- Vector spaces: linear independence, spans, bases, dimension, rank and nullity, and row, column and null spaces
 - Eigenvalues, eigenvectors and eigenspaces, and diagonalisation
 - Applications such as long-run behaviour of A^k x and population models
 - Mathematical proofs, a substantial part of both the lectures and the final exam

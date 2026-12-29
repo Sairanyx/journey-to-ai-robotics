@@ -6,7 +6,7 @@
 
 ## What I learned
 
-- Logic: propositional logic, logical equivalence and truth tables
+- Logic: propositional logic, logical equivalence, truth tables and simple logic gates
 - Combinatorics: the sum and product rules, permutations and combinations
 - Number theory: divisibility, the Euclidean algorithm and congruences
 - Cryptography: RSA and hash functions built on number theory

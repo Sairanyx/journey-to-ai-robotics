@@ -12,7 +12,7 @@
 - Trigonometry: the unit circle, trigonometric equations and the sine and cosine rules
 - Vectors: modelling with vectors, scalar and cross products
 - Matrices: determinants and inverses
-- Complex numbers
+- Complex numbers: arithmetic, the complex plane and simple applications
 
 The course had weekly handwritten assignments and two handwritten problem-solving exams, one halfway through the semester and one at the end, all solved without digital tools.
 

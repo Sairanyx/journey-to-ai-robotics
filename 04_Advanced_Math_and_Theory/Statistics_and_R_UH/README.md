@@ -30,7 +30,7 @@
 - Arithmetic with scalars, vectors and matrices, and R data types
 - Statistical, distribution and simulation functions
 - Cross tabulation and loading data sets from files
-- Writing functions with named arguments, for loops, sapply() and apply()
+- Writing functions with named arguments and for loops
 - Classifying data, confidence intervals, lists and statistical tests
 
 Six weeks of written and R exercises, with R checked in RTMC, and a final exam.

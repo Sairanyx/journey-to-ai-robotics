@@ -8,8 +8,8 @@
 
 - Parametric curves and vector-valued functions, plotted in MATLAB
 - Functions of several variables: graphs, contour plots, limits and continuity
-- Partial derivatives, directional derivatives, the gradient, and the chain rule with the derivative matrix
-- Local and global extreme values
+- First and higher order partial derivatives, directional derivatives, the gradient, and the chain rule with the derivative matrix
+- Local and global extreme values, the Hessian matrix and constrained extrema with Lagrange's method
 - Double integrals from Riemann sums, over rectangles and general regions
 - Integrals in polar coordinates, and triple integrals in cylindrical and spherical coordinates
 - Mathematical proofs, a substantial part of both the lectures and the final exam
