@@ -17,4 +17,6 @@ The project built **TAPE**, a system that scores how an RC car drives from four 
 
 Sam (Semen) Kustikov, Claudia Mofor, Shahana Patel and Hetvi Bavisiya.
 
+Project supervisor: Amin Majd, Senior AI Specialist, AIS Research Group
+
 Official course description: [TUAS study guide, TT00DM62](https://opinto-opas.turkuamk.fi/21632/en/21715/21716/1416/0/32490?lang=en)
