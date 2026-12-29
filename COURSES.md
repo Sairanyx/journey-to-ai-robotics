@@ -64,14 +64,14 @@ Grades are on a scale of 1 to 5. P means pass. Each course links to its folder, 
 
 | Course | Credits | Grade | What I learned |
 |---|---|---|---|
-| [Engineering Precalculus](01_Foundations/Engineering_Precalculus) | 5 | 5 | Functions, equations, trigonometry and vectors. |
+| [Engineering Precalculus](01_Foundations/Engineering_Precalculus) | 5 | 5 | Functions, equations, trigonometry, vectors, matrices and complex numbers. |
 | [Calculus](01_Foundations/Calculus) | 5 | 5 | Limits, derivatives and integrals, with applications. |
 | [Topics in Applied Mathematics](04_Advanced_Math_and_Theory/Topics_in_Applied_Math) | 5 | 5 | Logic, number theory, combinatorics, and Taylor and Fourier series. |
 | [Multivariable Calculus (TUNI)](04_Advanced_Math_and_Theory/Multivariable_Calculus_TUNI) | 5 | 4 | Parametric curves, functions of several variables, double and triple integrals, and polar coordinates. |
 | [Vectors and Matrices (TUNI)](04_Advanced_Math_and_Theory/Vectors_and_Matrices_TUNI) | 5 | 4 | Linear algebra: vectors, matrices, linear systems and transformations. |
-| [Discrete Mathematics (UTU)](04_Advanced_Math_and_Theory/Discrete_Mathematics_UTU) | 3 | 5 | Logic, sets, relations, combinatorics and graphs. |
+| [Discrete Mathematics (UTU)](04_Advanced_Math_and_Theory/Discrete_Mathematics_UTU) | 3 | 5 | Graph theory, combinatorics and formal languages. |
 | [Basics of Statistics and R I (UH)](04_Advanced_Math_and_Theory/Statistics_and_R_UH) | 5 | 4 | Descriptive statistics, probability and basic inference in R. |
-| [Engineering Physics](01_Foundations/Engineering_Physics) | 5 | 4 | Mechanics, energy and waves. |
+| [Engineering Physics](01_Foundations/Engineering_Physics) | 5 | 4 | Mechanics, energy, electricity, magnetism and electromagnetic waves. |
 | [Measurements in Physics](01_Foundations/Measurements_in_Physics) | 5 | 5 | Lab measurements in optics and electricity, uncertainty analysis and lab reports. |
 
 ## Projects, entrepreneurship and work
