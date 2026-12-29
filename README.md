@@ -109,7 +109,7 @@ All at the **Autonomous & Intelligent Systems Laboratory (AIS Lab)**, Turku UAS.
 
 Every course, with grades and what I learned, is in **[COURSES.md](COURSES.md)**.
 
-**Spring 2027:** [bachelor's thesis](05_Projects_and_Thesis/Bachelors_Thesis) at AIS Lab, continuing the R&D project by integrating TAPE with the Sim2Real cars, an [independent ML project](05_Projects_and_Thesis/Independent_ML_Project) on privacy-preserving genomic ancestry estimation, and C++ at Aalto University. These 38 credits complete my degree.
+**Spring 2027:** [bachelor's thesis](05_Projects_and_Thesis/Bachelors_Thesis) at AIS Lab, continuing the R&D project by integrating TAPE with the Sim2Real cars, an [independent ML project](05_Projects_and_Thesis/Independent_ML_Project) on privacy-preserving genomic ancestry estimation, and C++ at Tampere University. These 38 credits complete my degree.
 
 ---
 
