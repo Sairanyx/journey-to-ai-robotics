@@ -108,4 +108,4 @@ These are not done yet. Together they make the last 38 credits, which completes 
 | [Bachelor's thesis](05_Projects_and_Thesis/Bachelors_Thesis) | 15 | Not done yet | Machine learning conversions for environmental sensor data, at AIS Lab |
 | [Independent ML project](05_Projects_and_Thesis/Independent_ML_Project) | 10 | Not done yet | Privacy-preserving genomic ancestry estimation |
 | [R&D project, continued](05_Projects_and_Thesis/RnD_Project_Continued) | 8 | Not done yet | Integrating TAPE with the Sim2Real reinforcement learning cars |
-| [C++ programming (Aalto)](03_Robotics_and_Embedded/Cpp_Programming) | 5 | Not done yet | C++ for robotics software, at Aalto University |
+| [Programming 2: Techniques (C++)](03_Robotics_and_Embedded/Cpp_Programming) | 5 | Not done yet | C++ for robotics software, at Tampere University |
