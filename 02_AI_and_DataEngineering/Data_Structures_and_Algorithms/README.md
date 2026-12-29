@@ -9,7 +9,7 @@
 - Lists, stacks, queues, hash tables, trees and graphs
 - Sorting and searching
 - Algorithm design and Big O analysis
-- Sliding window and two-pointer techniques
+- Sliding window, recurrences solved in constant memory, greatest common divisor and matrix traversal
 
 ## Course project
 
@@ -19,7 +19,7 @@
 - Binary tree, binary search tree and a self-balancing AVL tree
 - Bubble, insertion and merge sort, linear and binary search, with timing plots
 
-My part: the AVL tree, the binary tree, the list and most of the notebook.
+My part: the AVL tree with its four rotation cases, the binary tree, drawings of both trees, the list and most of the notebook.
 
 ## In this folder
 
